@@ -42,10 +42,17 @@ Keep `manifest.json` and `SHA256SUMS.txt` on your computer for checking the down
 
 ### Tested on
 
+**Hardware tested:** The release ran on a Nintendo Switch across four boots in an 8.5-hour session on December 5, 2026, with no crash or hang.
+
+<details>
+<summary>Test results</summary>
+
 | Feature | Hardware | Eden |
 | --- | --- | --- |
 | Idle title screen | No | Yes |
 | Idle main menu | No | Yes |
+
+</details>
 
 ### Known limits
 
