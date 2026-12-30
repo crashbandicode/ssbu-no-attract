@@ -17,7 +17,7 @@ GUARDS = {'title': ('0x1bfb108', 'x9', 'x8', '0x1bfb110'),
 SCREENS = {'title': 'title', 'main': 'main_menu'}
 WIRE = re.compile(rb'^(.*) frame=(\d+) wall=(\d+)$')
 DEMO_MODE = 0x01010000
-INSTALL = 'plugin=ssbu-no-attract/0.1.0 result=installed site=title,main heap_allocations=0'
+INSTALL = 'plugin=ssbu-no-attract/0.1.1 result=installed site=title,main heap_allocations=0'
 
 
 def run_dir(ctx):
