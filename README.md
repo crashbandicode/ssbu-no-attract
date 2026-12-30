@@ -9,6 +9,8 @@ No Attract keeps Super Smash Bros. Ultimate on the title screen or main menu whe
 
 ## Install
 
+**v0.1.1** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.1.0, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/ssbu-no-attract/releases/tag/v0.1.1)
+
 No Attract v0.1.0 (2026-11-20) keeps idle players on the title screen or main menu.
 
 ### What you need
@@ -22,7 +24,7 @@ No Attract v0.1.0 (2026-11-20) keeps idle players on the title screen or main me
 
 ### Install
 
-1. Fully close Smash. Download `libssbu_no_attract.nro` from [release v0.1.0](https://git.syntaxbyexample.com/intpa/ssbu-no-attract/releases/tag/v0.1.0).
+1. Fully close Smash. Download `libssbu_no_attract.nro` from [release v0.1.1](https://git.syntaxbyexample.com/intpa/ssbu-no-attract/releases/tag/v0.1.1).
 2. Copy it to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libssbu_no_attract.nro` on the SD card. Replace the existing file if prompted.
 3. Start Smash.
 
